@@ -8,9 +8,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v2
-    - name: Use Node.js 14.x
+    - name: Use Node.js >=26.12.1 <27
       uses: actions/setup-node@v1
       with:
-        node-version: '14.x'
+        node-version: '>=26.12.1 <27'
     - run: npm ci
     - run: npm test
